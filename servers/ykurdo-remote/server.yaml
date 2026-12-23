@@ -1,0 +1,24 @@
+name: ykurdo-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - remote
+    - windows
+    - automation
+    - filesystem
+    - terminal
+    - git
+about:
+  title: YKurdo Remote
+  description: Securely connect AI agents to your Windows PC over an encrypted tunnel to inspect workspaces, read/edit files, run Git and shell commands, and monitor live devices with granular access controls.
+  icon: https://ykurdo.sdigital.app/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://ykurdo-api.sdigital.app/mcp
+oauth:
+  - provider: ykurdo-remote
+    secret: ykurdo-remote.personal_access_token
+    env: YKURDO_REMOTE_PERSONAL_ACCESS_TOKEN
